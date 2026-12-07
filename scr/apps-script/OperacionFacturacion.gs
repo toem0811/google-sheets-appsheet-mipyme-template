@@ -22,6 +22,7 @@ function onOpen() {
     .addItem('🪵 Ver Registro de Errores', 'mostrarLogErrores')
     .addSeparator()
     .addItem('📊 Abrir Dashboard Financiero', 'mostrarDashboard')
+    .addItem('🛠️ Inicializar Hojas Operativas', 'inicializarPlantillaOperativa')
     .addToUi();
 }
 
