@@ -1,0 +1,17 @@
+# Archivos locales, temporales y de sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+
+# Entornos y dependencias locales (si agregas herramientas web/scripts)
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Archivos de configuración local con IDs o datos sensibles no deseados
+CONFIG.local.gs
+config.local.json
+secrets.*
